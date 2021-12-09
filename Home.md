@@ -1,5 +1,5 @@
 *Implement a image dump for 2d arrays*
-`
+```
 void drawMap(int[,] map, List<(int x, int y)> lowPoints = null)
 {
 	var mx = map.GetLength(1);
@@ -30,4 +30,4 @@ void drawMap(int[,] map, List<(int x, int y)> lowPoints = null)
 	}
 
 	image.Dump();
-}`
+}```
